@@ -2,6 +2,7 @@
 import Ic_kategori from '../Components/IconKategori'
 import { IconSearch } from '../Components/Icons'
 import KartuKategori from '../Components/KartuKategori'
+import Bottombar from '../Components/Bottombar'
 function Home() {
 
     return (
@@ -27,7 +28,7 @@ function Home() {
                     </div>
                 </div>
 
-                <div className=" place-items-center gap-2 m-0 mt-7 grid grid-cols-2 grid-rows-3 h-min w-full">
+                <div className=" place-items-center mb-20 gap-2 m-0 mt-7 grid grid-cols-2 grid-rows-3 h-min w-full">
                     <KartuKategori />
                     <KartuKategori />
                     <KartuKategori />
@@ -37,6 +38,7 @@ function Home() {
 
 
             </div>
+            <Bottombar /> 
         </div>
     )
 }
