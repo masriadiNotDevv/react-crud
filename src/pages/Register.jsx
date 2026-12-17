@@ -9,7 +9,21 @@ function Register() {
         password : "",
     })
     async function registerHandler() {
-        alert(1 )
+        const req = await fetch("http://localhost:3000/register", {
+            method : "POST",
+            headers :
+                {"Content-Type" : "application/json",},
+            body : JSON.stringify({
+                username : data.username,
+                email : data.email,
+                number : data.number,
+                password : data.password
+
+            })
+        })
+        const res = await req.json()
+        alert(res.msg)
+
     }
     return (
         <div className="bg-zinc-100 w-full min-h-screen flex flex-col justify-center items-center py-8">
