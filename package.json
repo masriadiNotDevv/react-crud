@@ -11,6 +11,8 @@
   },
   "dependencies": {
     "@rolldown/binding-win32-x64-msvc": "^1.5.1",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-router-dom": "^7.9.3"

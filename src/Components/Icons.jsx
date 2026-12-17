@@ -78,11 +78,20 @@ export const IconKeranjang = ({ size = 24, color = "#3B82F6" }) => (
   </svg>
 );
 
-export const IconAccount = ({ size = 24, color = "#3B82F6" }) => (
-  <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+export const Hamburger = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" width={24} height={24} viewBox="0 0 24 24" fill="currentColor" className="icon icon-tabler icons-tabler-filled icon-tabler-menu-2">
     <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-    <path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
-    <path d="M4 21v-2a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v2" />
+    <path d="M21 6a1 1 0 0 1 -1 1h-16a1 1 0 1 1 0 -2h16a1 1 0 0 1 1 1" />
+    <path d="M21 12a1 1 0 0 1 -1 1h-16a1 1 0 0 1 0 -2h16a1 1 0 0 1 1 1" />
+    <path d="M21 18a1 1 0 0 1 -1 1h-16a1 1 0 0 1 0 -2h16a1 1 0 0 1 1 1" />
+  </svg>
+)
+
+export const Logo = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" width={16} height={16} viewBox="0 0 24 24" fill="currentColor" className="icon icon-tabler icons-tabler-filled icon-tabler-user">
+    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+    <path d="M12 2a5 5 0 1 1 -5 5l.005 -.217a5 5 0 0 1 4.995 -4.783z" />
+    <path d="M14 14a5 5 0 0 1 5 5v1a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-1a5 5 0 0 1 5 -5h4z" />
   </svg>
 );
 
@@ -93,7 +102,40 @@ export const IconSetting = ({ size = 24, color = "#3B82F6" }) => (
     <path d="M12 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
   </svg>
 );
+export const Beranda = ({ size = 20, color = "white" }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill={color} className="icon icon-tabler icons-tabler-filled icon-tabler-smart-home">
+    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+    <path d="M19.613 7.92a3.666 3.666 0 0 1 1.417 2.895v7.2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-7.199a3.665 3.665 0 0 1 1.415 -2.895l5.334 -4.148a3.666 3.666 0 0 1 4.502 0l5.332 4.147zm-3.096 7.936a1 1 0 0 0 -1.034 -1.712c-.961 .58 -2.225 .856 -3.484 .856c-1.259 0 -2.522 -.276 -3.482 -.856a1 1 0 0 0 -1.034 1.712c1.248 .753 2.88 1.144 4.516 1.144c1.636 0 3.269 -.39 4.518 -1.144z" />
+  </svg>
+)
 
+export const IconProfile = ({ size = 20, color = "#3B82F6" }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="icon icon-tabler icons-tabler-outline icon-tabler-user">
+    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+    <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+    <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+  </svg>
+)
+
+export const IconTerbooking = ({ size = 20, color = "#3B82F6" }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="icon icon-tabler icons-tabler-outline icon-tabler-calendar-check">
+    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+    <path d="M11.5 21h-5.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v6" />
+    <path d="M16 3v4" />
+    <path d="M8 3v4" />
+    <path d="M4 11h16" />
+    <path d="M15 19l2 2l4 -4" />
+  </svg>
+)
+
+export const IconBantuan = ({ size = 20, color = "#3B82F6" }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="icon icon-tabler icons-tabler-outline icon-tabler-help-circle">
+    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+    <path d="M12 16v.01" />
+    <path d="M12 13a2 2 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483" />
+  </svg>
+)
 export const Icons = {
   elektronik: IconElektronik,
   dapur: IconDapur,
@@ -103,6 +145,5 @@ export const Icons = {
   hamburger: IconHamburger,
   home: IconHome,
   keranjang: IconKeranjang,
-  account: IconAccount,
   setting: IconSetting,
 };

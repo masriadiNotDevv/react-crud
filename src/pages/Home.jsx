@@ -1,9 +1,24 @@
 ﻿import Navbar from '../Components/Navbar'
+import {useNavigate} from 'react-router-dom'
 import Ic_kategori from '../Components/IconKategori'
 import { IconSearch } from '../Components/Icons'
 import KartuKategori from '../Components/KartuKategori'
 import Bottombar from '../Components/Bottombar'
+import DetailBarang from './DetailBarang'
+
 function Home() {
+    const navigate = useNavigate() 
+    function detailTrigger(f) {
+        navigate(`/detail_barang/${f.id}`)
+    }
+
+    const data = [
+    {id : 1, nama : "laptop", harga : 120000, stok : 12, terjual : 5, terbooking : 1 },
+    {id : 2, nama : "keyboard", harga : 100000, stok : 32, terjual : 5, terbooking : 2 },
+    {id : 3, nama : "Mouse", harga : 5000, stok : 7, terjual : 5, terbooking : 42 },
+    {id : 4, nama : "USB Router", harga : 100000, stok : 43, terjual : 5, terbooking : 62 },
+    {id : 5, nama : "cas laptop", harga : 120000, stok : 76, terjual : 5, terbooking : 92 }
+    ]
 
     return (
         <div className="h-screen w-full  bg-zinc-50 flex flex-col ">
@@ -29,11 +44,10 @@ function Home() {
                 </div>
 
                 <div className=" place-items-center mb-20 gap-2 m-0 mt-7 grid grid-cols-2 grid-rows-3 h-min w-full">
-                    <KartuKategori />
-                    <KartuKategori />
-                    <KartuKategori />
-                    <KartuKategori />
-                    <KartuKategori />
+                   {data.map((f, index) => (
+                       <KartuKategori key={index} title={f.nama} onClick={() => detailTrigger(f)} />
+                   ))}
+                   
                 </div>
 
 

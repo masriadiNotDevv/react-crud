@@ -1,4 +1,4 @@
-function KartuKategori() {
+function KartuKategori({onClick}) {
     return (
         <div className="bg-white w-40 h-auto rounded-xl shadow-md overflow-hidden">
             <img
@@ -28,7 +28,7 @@ function KartuKategori() {
                     </svg>
                     Stok tersisa: 12
                 </p>
-                <button className="w-full bg-blue-600 hover:bg-blue-700 text-white text-xs rounded-md py-2 mt-3 flex items-center justify-center gap-1">
+                <button onClick={() => onClick()} className="w-full bg-blue-600 hover:bg-blue-700 text-white text-xs rounded-md py-2 mt-3 flex items-center justify-center gap-1">
                     <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                         <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" />
                         <circle cx="12" cy="12" r="3" />
