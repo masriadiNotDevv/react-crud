@@ -1,61 +1,33 @@
-import { Beranda, IconBantuan, IconProfile, IconTerbooking } from "./Icons"
-import { useState } from "react"
-import IconsBottomBar from './IconsBottomBar'
+import { Beranda, IconBantuan, IconProfile, IconTerbooking } from "./Icons";
+import { useNavigate, useLocation } from "react-router-dom";
+import IconsBottomBar from "./IconsBottomBar";
+const menus = [
+    { key: "beranda", name: "beranda", path: "/home", Icon: Beranda },
+    { key: "booking", name: "terbooking", path: "/terbooking", Icon: IconTerbooking },
+    { key: "bantuan", name: "bantuan", path: "/bantuan", Icon: IconBantuan },
+    { key: "profile", name: "profile", path: "/profile", Icon: IconProfile },
+];
 function Bottombar() {
-    const [on, setOff] = useState({
-        beranda : true,
-        booking : false,
-        bantuan : false,
-        profile : false,
-    })
-
-
-    function homeTr() {
-        setOff((prev) => ({
-            ...prev,
-            beranda: true,
-            booking: false,
-            bantuan : false,
-            profile: false,
-        }));
-    }
-    function bookTr() {
-        setOff((prev) => ({
-            ...prev,
-            beranda: false,
-            booking: true,
-            bantuan : false,
-            profile: false,
-        }));
-    }
-    function helpTr() {
-        setOff((prev) => ({
-            ...prev,
-            beranda: false,
-            booking: false,
-            bantuan : true,
-            profile: false,
-        }));
-    }
-    function profileTr() {
-        setOff((prev) => ({
-            ...prev,
-            beranda: false,
-            booking: false,
-            bantuan : false,
-            profile: true,  
-        }));
-    }
+    const navigate = useNavigate();
+    const location = useLocation();
     return (
-        <div className="  flex  items-center  justify-center h-[10vh]  w-full   fixed bottom-6">
-            <div className="bg-blue-100 outline-2 outline-blue-50 shadow-xl rounded-[24px]  p-1 w-[90%] flex justify-around items-center">
-                <IconsBottomBar onClick={() => homeTr()} icon={<Beranda size={20} color={on.beranda ? "white" : "#3B82F6"} />} name="beranda" active={on.beranda} />
-                <IconsBottomBar onClick={() => bookTr()} icon={<IconTerbooking size={20} color={on.booking ? "white" : "#3B82F6"} />} name="terbooking" active={on.booking}/>
-                <IconsBottomBar onClick={() => helpTr()} icon={<IconBantuan size={20} color={on.bantuan ? "white" : "#3B82F6"} />} name="bantuan" active={on.bantuan} />
-                <IconsBottomBar onClick={() => profileTr()} icon={<IconProfile size={20} color={on.profile ? "white" : "#3B82F6"} />} name="profile" active={on.profile}/>
+        <div className="flex items-center justify-center h-[10vh] w-full fixed bottom-2">
+            <div className="bg-blue-100 outline-2 outline-blue-50 shadow-xl rounded-[24px] p-1 w-[90%] flex justify-around items-center">
+                {menus.map(({ key, name, path, Icon }) => {
+                    const isActive = location.pathname === path;
+                    return (
+                        <IconsBottomBar
+                            key={key}
+                            onClick={() => navigate(path)}
+                            icon={<Icon size={20} color={isActive ? "white" : "#3B82F6"} />}
+                            name={name}
+                            active={isActive}
+                        />
+                    );
+                })}
             </div>
         </div>
-    )
+    );
 }
 
-export default Bottombar    
+export default Bottombar;

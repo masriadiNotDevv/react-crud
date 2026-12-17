@@ -1,49 +1,72 @@
-﻿export default function Login() {
-  return (
-    <div className="min-h-screen bg-slate-100 flex items-center justify-center px-4">
-      <div className="w-full max-w-sm rounded-2xl bg-white p-8 shadow-sm border border-slate-200">
-        <div className="mb-6 text-center">
-          <h1 className="text-2xl font-semibold text-slate-900">Login</h1>
-          <p className="mt-1 text-sm text-slate-500">Masuk ke akun kamu</p>
-        </div>
+﻿import { IconLock, IconMail, IconPhone, IconProfile } from "../Components/Icons"
 
-        <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
+function Login() {
+  return (
+    <div className="bg-zinc-100 w-full min-h-screen flex flex-col justify-center items-center py-8">
+      <div className="h-min w-80 flex flex-col items-center bg-white rounded-2xl shadow-lg p-8">
+        <svg xmlns="http://www.w3.org/2000/svg" width={34} height={34} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className=" stroke-blue-400 icon icon-tabler icons-tabler-outline icon-tabler-door">
+          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+          <path d="M14 12v.01" />
+          <path d="M3 21h18" />
+          <path d="M6 21v-16a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v16" />
+        </svg>
+        <h1 className="font-semibold text-blue-400">
+         Login
+        </h1>
+        <h1 className="font-thin text-[15px] text-center w-64 justify-center text-zinc-500 mt-[-5px]">
+          masuk ke applikasi dan lihat stok barang
+        </h1>
+
+        <form className="mt-4 w-full space-y-3" onSubmit={(e) => e.preventDefault()}>
+         
+
+         
+
           <div>
-            <label className="mb-1 block text-sm font-medium text-slate-700" htmlFor="email">
-              Email
+            <label className="mb-1 block text-xs font-medium text-zinc-700" htmlFor="register_nomor_telepon">
+              Nomor Telepon
             </label>
-            <input
-              id="email"
-              type="email"
-              placeholder="nama@email.com"
-              className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200"
-            />
+            <div className="relative">
+              <span className="absolute left-3 top-1/2 -translate-y-1/2">
+                <IconPhone size={16} color="#94A3B8" />
+              </span>
+              <input
+                id="register_nomor_telepon"
+                type="tel"
+                placeholder="08xxxxxxxxxx"
+                className="w-full rounded-lg border border-zinc-300 pl-9 pr-3 py-2 text-xs text-zinc-900 outline-none transition focus:border-blue-400 focus:ring-2 focus:ring-blue-100"
+              />
+            </div>
           </div>
 
           <div>
-            <label className="mb-1 block text-sm font-medium text-slate-700" htmlFor="password">
+            <label className="mb-1 block text-xs font-medium text-zinc-700" htmlFor="register_password">
               Password
             </label>
-            <input
-              id="password"
-              type="password"
-              placeholder="••••••••"
-              className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200"
-            />
+            <div className="relative">
+              <span className="absolute left-3 top-1/2 -translate-y-1/2">
+                <IconLock size={16} color="#94A3B8" />
+              </span>
+              <input
+                id="register_password"
+                type="password"
+                placeholder="Masukan password"
+                className="w-full rounded-lg border border-zinc-300 pl-9 pr-3 py-2 text-xs text-zinc-900 outline-none transition focus:border-blue-400 focus:ring-2 focus:ring-blue-100"
+              />
+            </div>
           </div>
 
+         
           <button
             type="submit"
-            className="w-full rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-medium text-white transition hover:bg-slate-800"
+            className="w-full rounded-lg bg-blue-400 px-4 py-2.5 text-sm font-medium text-white transition hover:bg-blue-500"
           >
-            Masuk
+            masuk
           </button>
         </form>
-
-        <p className="mt-6 text-center text-sm text-slate-500">
-          Belum punya akun? <span className="font-medium text-slate-900 cursor-pointer hover:underline">Daftar</span>
-        </p>
       </div>
     </div>
   )
 }
+
+export default Login

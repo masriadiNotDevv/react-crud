@@ -23,7 +23,7 @@ function Home() {
     return (
         <div className="h-screen w-full  bg-zinc-50 flex flex-col ">
             <Navbar />
-            <div className="h-full w-full overflow-y-scroll bg-gray-100  p-8 ">
+            <div className="h-full w-full overflow-y-scroll bg-gray-100  p-6 ">
 
                 <div className="p-4 bg-white shadow-xl rounded-xl w-full flex flex-col items-center">
                     <div className="h-14 flex w-full bg-blue-50 rounded-lg overflow-hidden">

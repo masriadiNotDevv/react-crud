@@ -2,6 +2,8 @@
 import Login from './pages/Login'
 import Home from './pages/Home'
 import DetailBarang from './pages/DetailBarang'
+import Profile from './pages/Profile'
+import Register from './pages/Register'
 export default function App() {
   return (
     <BrowserRouter>
@@ -10,6 +12,9 @@ export default function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/detail_barang/:id" element={<DetailBarang />} />
         <Route path="/home" element={<Home /> } /> 
+        <Route path="/profile" element={<Profile /> } /> 
+        <Route path="/register" element={<Register />} /> 
+
       </Routes>
     </BrowserRouter>
   )
