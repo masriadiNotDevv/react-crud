@@ -4,7 +4,6 @@ function Register() {
 
     const [data, setData] = useState({
         username : "",
-        email : "",
         number : "",
         password : "",
     })
@@ -15,7 +14,6 @@ function Register() {
                 {"Content-Type" : "application/json",},
             body : JSON.stringify({
                 username : data.username,
-                email : data.email,
                 number : data.number,
                 password : data.password
 
@@ -64,28 +62,7 @@ function Register() {
                         </div>
                     </div>
 
-                    <div>
-                        <label className="mb-1 block text-xs font-medium text-zinc-700" htmlFor="register_email">
-                            Email
-                        </label>
-                        <div className="relative">
-                            <span className="absolute left-3 top-1/2 -translate-y-1/2">
-                                <IconMail size={16} color="#94A3B8" />
-                            </span>
-                            <input
-                                id="register_email"
-                                value={data.email}
-                                onChange={e =>setData((prev) => ({
-                                    ...prev,
-                                    email : e.target.value,
-                                }))}
-                                type="email"
-                                placeholder="nama@email.com"
-                                className="w-full rounded-lg border border-zinc-300 pl-9 pr-3 py-2 text-xs text-zinc-900 outline-none transition focus:border-blue-400 focus:ring-2 focus:ring-blue-100"
-                            />
-                        </div>
-                    </div>
-
+                  
                     <div>
                         <label className="mb-1 block text-xs font-medium text-zinc-700" htmlFor="register_nomor_telepon">
                             Nomor Telepon
